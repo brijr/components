@@ -17,7 +17,7 @@ export const End = () => {
             </Link>
           </Button>
           <Button variant="outline" asChild size="icon">
-            <Link href="https://x.com/bridgertower">
+            <Link href="https://x.com/bridgerto">
               <Twitter className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all" />
               <span className="sr-only">Visit Twitter</span>
             </Link>
@@ -34,7 +34,7 @@ export const End = () => {
           . follow me on{" "}
           <a
             className="border-b transition-all hover:border-b-orange-500"
-            href="https://x.com/bridgertower"
+            href="https://x.com/bridgerto"
           >
             x (twitter)
           </a>
